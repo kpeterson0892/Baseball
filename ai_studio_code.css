@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar for the drill list */
+.hide-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.hide-scroll::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1; 
+  border-radius: 4px;
+}
